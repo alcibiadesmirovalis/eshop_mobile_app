@@ -1,0 +1,13 @@
+<resources>
+    <style name="NavigationViewStyle">
+        <item name="android:textSize">25sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <item name="android:font">@drawable/background6</item>
+        <item name="android:textStyle">bold</item>
+
+
+    </style>
+
+
+</resources>

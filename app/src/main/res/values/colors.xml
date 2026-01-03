@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#E0FFD8</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_blue">#B5DFAC</color>
+    <color name="toolbar_color">#16D5F7</color>
+    <color name="welcomeText">#AE8BFFDE</color>
+    <color name="search">#7769FFD4</color>
+    <color name="about_title">#9F61BEE8</color>
+    <color name="searchingColors">#83C3FF9A</color>
+    <color name="insertColors">#6A15BBB5</color>
+</resources>
